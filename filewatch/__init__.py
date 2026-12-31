@@ -3,6 +3,8 @@
 from .baseline import Baseline, create_baseline
 from .compare import ChangeEvent, compare_baseline
 from .discovery import ScanResult, scan
+from .monitor import PeriodicMonitor
+from .storage import SQLiteStore
 
 __all__ = [
     "Baseline",
@@ -11,5 +13,7 @@ __all__ = [
     "compare_baseline",
     "create_baseline",
     "scan",
+    "PeriodicMonitor",
+    "SQLiteStore",
 ]
 
